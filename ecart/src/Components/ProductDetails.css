@@ -1,0 +1,44 @@
+.product-details-container {
+    display: flex;
+    justify-content: center;
+    padding: 20px;
+  }
+  
+  .product-details {
+    display: flex;
+    max-width: 1000px;
+    gap: 30px;
+  }
+  
+  .product-details img {
+    width: 300px;
+    height: 300px;
+    object-fit: cover;
+  }
+  
+  .product-info {
+    max-width: 600px;
+  }
+  
+  .product-info h2 {
+    font-size: 2rem;
+    margin-bottom: 10px;
+  }
+  
+  .product-info p {
+    font-size: 1.2rem;
+    margin-bottom: 20px;
+  }
+  
+  .product-info button {
+    background-color: #ff7f50;
+    border: none;
+    padding: 10px 20px;
+    font-size: 1rem;
+    cursor: pointer;
+  }
+  
+  .product-info button:hover {
+    background-color: #ff5722;
+  }
+  

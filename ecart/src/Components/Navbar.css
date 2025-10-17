@@ -1,0 +1,170 @@
+.custom-navbar {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  padding: 12px 20px;
+  background: #fff;
+  box-shadow: 0 2px 12px rgba(0, 0, 0, 0.08);
+  position: fixed; /* yaha sticky ki jagah fixed */
+  top: 0;           /* top par chipka rahe */
+  left: 0;
+  width: 100%;      /* pura width le */
+  z-index: 999;     
+}
+
+
+/* Logo */
+.logo a {
+  font-size: 24px;
+  font-weight: bold;
+  color: #dd2476;
+  text-decoration: none;
+}
+
+/* Nav Links */
+.nav-links {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.nav-links button {
+  background: none;
+  border: none;
+  font-weight: 500;
+  cursor: pointer;
+  color: #333;
+}
+
+.nav-links button.active,
+.nav-links button:hover {
+  color: #dd2476;
+  font-weight: 600;
+}
+
+/* Search & Icons */
+.search-cart {
+  display: flex;
+  align-items: center;
+  gap: 12px;
+}
+
+.search-box {
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+.search-box input {
+  padding: 6px 10px;
+  border-radius: 20px;
+  border: 1.5px solid #ddd;
+  outline: none;
+  width: 140px;
+}
+
+.search-box button {
+  border: none;
+  background: #dd2476;
+  color: #fff;
+  border-radius: 50%;
+  padding: 6px 10px;
+  cursor: pointer;
+}
+
+.search-cart a {
+  position: relative;
+  font-size: 20px;
+  color: #333;
+  text-decoration: none;
+}
+
+.search-cart a .badge {
+  position: absolute;
+  top: -6px;
+  right: -8px;
+  background: #ff512f;
+  color: white;
+  font-size: 11px;
+  font-weight: bold;
+  border-radius: 50%;
+  padding: 2px 5px;
+}
+
+.user-btn {
+  border: none;
+  background: none;
+  font-size: 16px;
+  color: #333;
+  cursor: pointer;
+  display: flex;
+  align-items: center;
+  gap: 5px;
+}
+
+/* Hamburger Menu (Hidden by default) */
+.mobile-menu-icon {
+  display: none;
+  font-size: 22px;
+  cursor: pointer;
+  color: #333;
+}
+
+/* ===== RESPONSIVE DESIGN ===== */
+@media (max-width: 768px) {
+  .custom-navbar {
+    flex-wrap: wrap;
+  }
+
+  .mobile-menu-icon {
+    display: block;
+  }
+
+  .nav-links {
+    display: none;
+    flex-direction: column;
+    width: 100%;
+    text-align: center;
+    background: #fff;
+    padding: 10px 0;
+    border-top: 1px solid #eee;
+  }
+
+  .nav-links.open {
+    display: flex;
+  }
+
+  .search-cart {
+    width: 100%;
+    justify-content: space-between;
+    margin-top: 10px;
+    flex-wrap: wrap;
+  }
+
+  .search-box input {
+    width: 100px;
+  }
+
+  .user-btn {
+    font-size: 14px;
+  }
+}
+
+@media (max-width: 480px) {
+  .logo a {
+    font-size: 20px;
+  }
+
+  .search-box input {
+    width: 90px;
+    font-size: 13px;
+  }
+
+  .search-cart a {
+    font-size: 18px;
+  }
+
+  .user-btn {
+    font-size: 13px;
+  }
+}

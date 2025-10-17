@@ -1,0 +1,97 @@
+.ads-section {
+  width: 100%;
+  padding: 50px 5%;
+  background: linear-gradient(135deg, #f8f9fa, #ffffff);
+  text-align: center;
+  font-family: "Poppins", sans-serif;
+}
+
+.ads-section h2 {
+  font-size: 2rem;
+  font-weight: 600;
+  color: #222;
+  margin-bottom: 30px;
+  position: relative;
+  display: inline-block;
+}
+
+.ads-section h2::after {
+  content: "";
+  width: 60%;
+  height: 3px;
+  background: #ff6b6b;
+  position: absolute;
+  left: 20%;
+  bottom: -10px;
+  border-radius: 10px;
+}
+
+.ads-container {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+  gap: 25px;
+  justify-items: center;
+  align-items: center;
+}
+
+.ad-card {
+  width: 100%;
+  max-width: 380px;
+  border-radius: 20px;
+  overflow: hidden;
+  position: relative;
+  box-shadow: 0 5px 15px rgba(0, 0, 0, 0.1);
+  transition: transform 0.4s ease, box-shadow 0.4s ease;
+  cursor: pointer;
+}
+
+.ad-card:hover {
+  transform: translateY(-10px) scale(1.03);
+  box-shadow: 0 10px 25px rgba(0, 0, 0, 0.2);
+}
+
+.ad-card img {
+  width: 100%;
+  height: 250px;
+  object-fit: cover;
+  transition: transform 0.4s ease;
+}
+
+.ad-card:hover img {
+  transform: scale(1.1);
+}
+
+.ad-card::after {
+  content: "Shop Now →";
+  position: absolute;
+  bottom: 15px;
+  right: 15px;
+  background: rgba(255, 107, 107, 0.9);
+  color: #fff;
+  padding: 6px 12px;
+  border-radius: 8px;
+  font-size: 0.9rem;
+  opacity: 0;
+  transform: translateY(10px);
+  transition: all 0.3s ease;
+}
+
+.ad-card:hover::after {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+/* 🌐 Responsive */
+@media (max-width: 768px) {
+  .ads-section {
+    padding: 30px 3%;
+  }
+
+  .ads-section h2 {
+    font-size: 1.7rem;
+  }
+
+  .ad-card img {
+    height: 200px;
+  }
+}

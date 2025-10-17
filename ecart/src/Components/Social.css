@@ -1,0 +1,145 @@
+.footer {
+  background-color:black;
+  padding: 40px 20px 20px;
+  font-family: 'Segoe UI', sans-serif;
+  color:white;
+  border-top: 1px solid #e5e7eb;
+}
+
+.footer-content {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 30px;
+  max-width: 1200px;
+  margin: auto;
+}
+
+.footer-brand,
+.footer-social,
+.footer-contact,
+.footer-newsletter,
+.footer-language {
+  flex: 1;
+  min-width: 220px;
+}
+
+.footer-brand h2 {
+  font-size: 28px;
+  margin-bottom: 10px;
+  color: #135dfc;
+}
+
+.footer-brand p {
+  font-size: 14px;
+  color: #135dfc;
+
+  max-width: 300px;
+}
+
+.footer-social h4,
+.footer-contact h4,
+.footer-newsletter h4,
+.footer-language h4 {
+  font-size: 18px;
+  margin-bottom: 10px;
+  color: #135dfc;
+}
+
+.social-container {
+  display: flex;
+  gap: 12px;
+}
+
+.social-icon {
+  width: 45px;
+  height: 45px;
+  background-color: white;
+  border-radius: 50%;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  font-size: 20px;
+  color: #333;
+  box-shadow: 0 4px 6px rgba(0,0,0,0.1);
+  transition: 0.3s ease;
+}
+
+.social-icon:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 10px rgba(0,0,0,0.15);
+}
+
+.facebook { color: #3b5998; }
+.twitter { color: #1da1f2; }
+.instagram { color: #e1306c; }
+.linkedin { color: #0077b5; }
+
+.footer-contact p,
+.footer-newsletter p {
+  font-size: 14px;
+  color:white;
+  margin: 5px 0;
+}
+
+.newsletter-form {
+  display: flex;
+  gap: 10px;
+  margin-top: 10px;
+}
+
+.newsletter-form input {
+  flex: 1;
+  padding: 8px 10px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  outline: none;
+}
+
+.newsletter-form button {
+  padding: 8px 15px;
+  background-color: #111827;
+  color: white;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: 0.3s ease;
+}
+
+.newsletter-form button:hover {
+  background-color: #374151;
+}
+
+.footer-language select {
+  padding: 8px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  background-color: white;
+  width: 100%;
+}
+
+.footer-bottom {
+  text-align: center;
+  margin-top: 30px;
+  padding-top: 20px;
+  border-top: 1px solid #ddd;
+  color:white;
+  font-size: 14px;
+}
+
+@media (max-width: 768px) {
+  .footer-content {
+    flex-direction: column;
+    text-align: center;
+    align-items: center;
+  }
+
+  .newsletter-form {
+    flex-direction: column;
+    width: 100%;
+  }
+
+  .newsletter-form input, .newsletter-form button {
+    width: 100%;
+  }
+}

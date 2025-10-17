@@ -1,0 +1,57 @@
+/* src/Components/Home.css */
+.home-page {
+  text-align: center;
+  background-color: #f9f9f9;
+}
+
+.hero-section {
+  margin-bottom: 40px;
+}
+
+/* Category section */
+.category-showcase {
+  padding: 40px 20px;
+}
+
+.category-showcase h2 {
+  font-size: 2rem;
+  margin-bottom: 20px;
+  color: #333;
+}
+
+.category-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+  gap: 20px;
+  justify-items: center;
+}
+
+.category-card {
+  background: white;
+  border-radius: 12px;
+  box-shadow: 0 3px 10px rgba(0,0,0,0.1);
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover {
+  transform: scale(1.05);
+}
+
+.category-card img {
+  width: 100%;
+  border-radius: 12px 12px 0 0;
+}
+
+.category-card h4 {
+  margin: 10px 0;
+  color: #444;
+}
+
+/* Promo Banner */
+.promo-banner {
+  background: linear-gradient(135deg, #ff9a9e, #fad0c4);
+  padding: 40px 20px;
+  color: #fff;
+  font-size: 1.2rem;
+  margin-top: 40px;
+}
